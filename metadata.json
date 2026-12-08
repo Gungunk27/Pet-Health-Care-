@@ -1,0 +1,6 @@
+{
+  "name": "Pet Care OS",
+  "description": "A calm daily care workspace for multi-pet profiles, health records, medication schedules, refill tracking, caregiver permissions, vet-visit prep, nearby pet-friendly places, and AI record summarization.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
